@@ -1,131 +1,15 @@
 [
     {
-        "manifest": "firmware/v3.4.3-6-test-leak-fix/manifestAll-standard.json",
-        "files": "firmware/v3.4.3-6-test-leak-fix/filesAll.json",
+        "manifest": "firmware/v3.4.3-4-test-psram-s2/manifestAll-standard.json",
+        "files": "firmware/v3.4.3-4-test-psram-s2/filesAll.json",
         "version": "v3.4.3",
-        "stage": "test-leak-fix",
+        "stage": "test-psram-s2",
         "variant": "standard",
-        "build": 6,
+        "build": 4,
         "chipFamilies": [
             "ESP32",
-            "ESP32-S2",
             "ESP32-C3",
-            "ESP32-S3"
-        ],
-        "builds": [
-            {
-                "chipFamily": "ESP32-S2",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-6.standard.test-leak-fix.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-6.standard.test-leak-fix.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-6.standard.test-leak-fix.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-6.standard.test-leak-fix.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-C3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-6.standard.test-leak-fix.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-6.standard.test-leak-fix.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-6.standard.test-leak-fix.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-6.standard.test-leak-fix.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-S3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-6.standard.test-leak-fix.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-6.standard.test-leak-fix.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-6.standard.test-leak-fix.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-6.standard.test-leak-fix.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32/bootloader.ESP32.v3.4.3-6.standard.test-leak-fix.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32/partitions.ESP32.v3.4.3-6.standard.test-leak-fix.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32/littlefs.ESP32.v3.4.3-6.standard.test-leak-fix.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32/firmware.ESP32.v3.4.3-6.standard.test-leak-fix.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "manifest": "firmware/v3.4.3-159-development/manifestAll-standard.json",
-        "files": "firmware/v3.4.3-159-development/filesAll.json",
-        "version": "v3.4.3",
-        "stage": "development",
-        "variant": "standard",
-        "build": 159,
-        "chipFamilies": [
-            "ESP32",
             "ESP32-S2",
-            "ESP32-C3",
             "ESP32-S3"
         ],
         "builds": [
@@ -133,22 +17,22 @@
                 "chipFamily": "ESP32-C3",
                 "parts": [
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-159.standard.development.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-4.standard.test-psram-s2.bin",
                         "offset": 4096,
                         "filetype": "bootloader"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-159.standard.development.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-4.standard.test-psram-s2.bin",
                         "offset": 32768,
                         "filetype": "partitions"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-159.standard.development.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-4.standard.test-psram-s2.bin",
                         "offset": 3538944,
                         "filetype": "filesystem"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-159.standard.development.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-4.standard.test-psram-s2.bin",
                         "offset": 65536,
                         "filetype": "firmware"
                     }
@@ -158,22 +42,22 @@
                 "chipFamily": "ESP32-S2",
                 "parts": [
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-159.standard.development.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-4.standard.test-psram-s2.bin",
                         "offset": 4096,
                         "filetype": "bootloader"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-159.standard.development.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-4.standard.test-psram-s2.bin",
                         "offset": 32768,
                         "filetype": "partitions"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-159.standard.development.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-4.standard.test-psram-s2.bin",
                         "offset": 3538944,
                         "filetype": "filesystem"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-159.standard.development.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-4.standard.test-psram-s2.bin",
                         "offset": 65536,
                         "filetype": "firmware"
                     }
@@ -183,22 +67,22 @@
                 "chipFamily": "ESP32",
                 "parts": [
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32/bootloader.ESP32.v3.4.3-159.standard.development.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32/bootloader.ESP32.v3.4.3-4.standard.test-psram-s2.bin",
                         "offset": 4096,
                         "filetype": "bootloader"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32/partitions.ESP32.v3.4.3-159.standard.development.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32/partitions.ESP32.v3.4.3-4.standard.test-psram-s2.bin",
                         "offset": 32768,
                         "filetype": "partitions"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32/littlefs.ESP32.v3.4.3-159.standard.development.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32/littlefs.ESP32.v3.4.3-4.standard.test-psram-s2.bin",
                         "offset": 3538944,
                         "filetype": "filesystem"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32/firmware.ESP32.v3.4.3-159.standard.development.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32/firmware.ESP32.v3.4.3-4.standard.test-psram-s2.bin",
                         "offset": 65536,
                         "filetype": "firmware"
                     }
@@ -208,1220 +92,22 @@
                 "chipFamily": "ESP32-S3",
                 "parts": [
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-159.standard.development.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-4.standard.test-psram-s2.bin",
                         "offset": 4096,
                         "filetype": "bootloader"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-159.standard.development.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-4.standard.test-psram-s2.bin",
                         "offset": 32768,
                         "filetype": "partitions"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-159.standard.development.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-4.standard.test-psram-s2.bin",
                         "offset": 3538944,
                         "filetype": "filesystem"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-159.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "manifest": "firmware/v3.3.3-130-stable/manifestAll-standard.json",
-        "files": "firmware/v3.3.3-130-stable/filesAll.json",
-        "version": "v3.3.3",
-        "stage": "stable",
-        "variant": "standard",
-        "build": 130,
-        "chipFamilies": [
-            "ESP32",
-            "ESP32-S2",
-            "ESP32-C3",
-            "ESP32-S3"
-        ],
-        "builds": [
-            {
-                "chipFamily": "ESP32-S2",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-S2/bootloader.ESP32-S2.v3.3.3-130.standard.stable.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-S2/partitions.ESP32-S2.v3.3.3-130.standard.stable.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-S2/littlefs.ESP32-S2.v3.3.3-130.standard.stable.bin",
-                        "offset": 3473408,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-S2/firmware.ESP32-S2.v3.3.3-130.standard.stable.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-S3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-S3/bootloader.ESP32-S3.v3.3.3-130.standard.stable.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-S3/partitions.ESP32-S3.v3.3.3-130.standard.stable.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-S3/littlefs.ESP32-S3.v3.3.3-130.standard.stable.bin",
-                        "offset": 3473408,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-S3/firmware.ESP32-S3.v3.3.3-130.standard.stable.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32/bootloader.ESP32.v3.3.3-130.standard.stable.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32/partitions.ESP32.v3.3.3-130.standard.stable.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32/littlefs.ESP32.v3.3.3-130.standard.stable.bin",
-                        "offset": 3473408,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32/firmware.ESP32.v3.3.3-130.standard.stable.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-C3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-C3/bootloader.ESP32-C3.v3.3.3-130.standard.stable.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-C3/partitions.ESP32-C3.v3.3.3-130.standard.stable.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-C3/littlefs.ESP32-C3.v3.3.3-130.standard.stable.bin",
-                        "offset": 3473408,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-C3/firmware.ESP32-C3.v3.3.3-130.standard.stable.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "manifest": "firmware/v3.3.3-130-stable/manifestAll-webSerial.json",
-        "files": "firmware/v3.3.3-130-stable/filesAll.json",
-        "version": "v3.3.3",
-        "stage": "stable",
-        "variant": "webSerial",
-        "build": 130,
-        "chipFamilies": [
-            "ESP32"
-        ],
-        "builds": [
-            {
-                "chipFamily": "ESP32",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-WebSerial/bootloader.ESP32.v3.3.3-130.webSerial.stable.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-WebSerial/partitions.ESP32.v3.3.3-130.webSerial.stable.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-WebSerial/littlefs.ESP32.v3.3.3-130.webSerial.stable.bin",
-                        "offset": 3473408,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-WebSerial/firmware.ESP32.v3.3.3-130.webSerial.stable.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "manifest": "firmware/v3.4.3-152-development/manifestAll-standard.json",
-        "files": "firmware/v3.4.3-152-development/filesAll.json",
-        "version": "v3.4.3",
-        "stage": "development",
-        "variant": "standard",
-        "build": 152,
-        "chipFamilies": [
-            "ESP32",
-            "ESP32-S2",
-            "ESP32-C3",
-            "ESP32-S3"
-        ],
-        "builds": [
-            {
-                "chipFamily": "ESP32-S2",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-152.standard.development.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-152.standard.development.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-152.standard.development.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-152.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-C3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-152.standard.development.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-152.standard.development.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-152.standard.development.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-152.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32/bootloader.ESP32.v3.4.3-152.standard.development.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32/partitions.ESP32.v3.4.3-152.standard.development.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32/littlefs.ESP32.v3.4.3-152.standard.development.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32/firmware.ESP32.v3.4.3-152.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-S3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-152.standard.development.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-152.standard.development.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-152.standard.development.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-152.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "manifest": "firmware/v3.4.3-158-development/manifestAll-standard.json",
-        "files": "firmware/v3.4.3-158-development/filesAll.json",
-        "version": "v3.4.3",
-        "stage": "development",
-        "variant": "standard",
-        "build": 158,
-        "chipFamilies": [
-            "ESP32",
-            "ESP32-S2",
-            "ESP32-C3",
-            "ESP32-S3"
-        ],
-        "builds": [
-            {
-                "chipFamily": "ESP32-S2",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-158.standard.development.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-158.standard.development.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-158.standard.development.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-158.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-C3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-158.standard.development.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-158.standard.development.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-158.standard.development.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-158.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-S3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-158.standard.development.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-158.standard.development.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-158.standard.development.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-158.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32/bootloader.ESP32.v3.4.3-158.standard.development.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32/partitions.ESP32.v3.4.3-158.standard.development.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32/littlefs.ESP32.v3.4.3-158.standard.development.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32/firmware.ESP32.v3.4.3-158.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "manifest": "firmware/v3.4.3-151-development/manifestAll-standard.json",
-        "files": "firmware/v3.4.3-151-development/filesAll.json",
-        "version": "v3.4.3",
-        "stage": "development",
-        "variant": "standard",
-        "build": 151,
-        "chipFamilies": [
-            "ESP32",
-            "ESP32-S2",
-            "ESP32-C3",
-            "ESP32-S3"
-        ],
-        "builds": [
-            {
-                "chipFamily": "ESP32-S2",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-151.standard.development.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-151.standard.development.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-151.standard.development.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-151.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-C3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-151.standard.development.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-151.standard.development.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-151.standard.development.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-151.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32/bootloader.ESP32.v3.4.3-151.standard.development.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32/partitions.ESP32.v3.4.3-151.standard.development.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32/littlefs.ESP32.v3.4.3-151.standard.development.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32/firmware.ESP32.v3.4.3-151.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-S3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-151.standard.development.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-151.standard.development.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-151.standard.development.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-151.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "manifest": "firmware/v3.4.3-1-test-asyncws-360/manifestAll-standard.json",
-        "files": "firmware/v3.4.3-1-test-asyncws-360/filesAll.json",
-        "version": "v3.4.3",
-        "stage": "test-asyncws-360",
-        "variant": "standard",
-        "build": 1,
-        "chipFamilies": [
-            "ESP32",
-            "ESP32-S2",
-            "ESP32-C3",
-            "ESP32-S3"
-        ],
-        "builds": [
-            {
-                "chipFamily": "ESP32-S2",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-1.standard.test-asyncws-360.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-1.standard.test-asyncws-360.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-1.standard.test-asyncws-360.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-1.standard.test-asyncws-360.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-C3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-1.standard.test-asyncws-360.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-1.standard.test-asyncws-360.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-1.standard.test-asyncws-360.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-1.standard.test-asyncws-360.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-S3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-1.standard.test-asyncws-360.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-1.standard.test-asyncws-360.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-1.standard.test-asyncws-360.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-1.standard.test-asyncws-360.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32/bootloader.ESP32.v3.4.3-1.standard.test-asyncws-360.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32/partitions.ESP32.v3.4.3-1.standard.test-asyncws-360.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32/littlefs.ESP32.v3.4.3-1.standard.test-asyncws-360.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32/firmware.ESP32.v3.4.3-1.standard.test-asyncws-360.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "manifest": "firmware/v3.4.3-3-test-elf-159/manifestAll-standard.json",
-        "files": "firmware/v3.4.3-3-test-elf-159/filesAll.json",
-        "version": "v3.4.3",
-        "stage": "test-elf-159",
-        "variant": "standard",
-        "build": 3,
-        "chipFamilies": [
-            "ESP32",
-            "ESP32-S2",
-            "ESP32-C3",
-            "ESP32-S3"
-        ],
-        "builds": [
-            {
-                "chipFamily": "ESP32-C3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-3.standard.test-elf-159.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-3.standard.test-elf-159.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-3.standard.test-elf-159.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-3.standard.test-elf-159.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-S2",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-3.standard.test-elf-159.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-3.standard.test-elf-159.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-3.standard.test-elf-159.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-3.standard.test-elf-159.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32/bootloader.ESP32.v3.4.3-3.standard.test-elf-159.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32/partitions.ESP32.v3.4.3-3.standard.test-elf-159.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32/littlefs.ESP32.v3.4.3-3.standard.test-elf-159.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32/firmware.ESP32.v3.4.3-3.standard.test-elf-159.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-S3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-3.standard.test-elf-159.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-3.standard.test-elf-159.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-3.standard.test-elf-159.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-3.standard.test-elf-159.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "manifest": "firmware/v3.4.0-142-stable/manifestAll-standard.json",
-        "files": "firmware/v3.4.0-142-stable/filesAll.json",
-        "version": "v3.4.0",
-        "stage": "stable",
-        "variant": "standard",
-        "build": 142,
-        "chipFamilies": [
-            "ESP32",
-            "ESP32-S2",
-            "ESP32-C3",
-            "ESP32-S3"
-        ],
-        "builds": [
-            {
-                "chipFamily": "ESP32-S2",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.0-142.standard.stable.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.0-142.standard.stable.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.0-142.standard.stable.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.0-142.standard.stable.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-C3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.0-142.standard.stable.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.0-142.standard.stable.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.0-142.standard.stable.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.0-142.standard.stable.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-S3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.0-142.standard.stable.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.0-142.standard.stable.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.0-142.standard.stable.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.0-142.standard.stable.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32/bootloader.ESP32.v3.4.0-142.standard.stable.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32/partitions.ESP32.v3.4.0-142.standard.stable.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32/littlefs.ESP32.v3.4.0-142.standard.stable.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32/firmware.ESP32.v3.4.0-142.standard.stable.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "manifest": "firmware/v3.4.3-5-test-leak-fix/manifestAll-standard.json",
-        "files": "firmware/v3.4.3-5-test-leak-fix/filesAll.json",
-        "version": "v3.4.3",
-        "stage": "test-leak-fix",
-        "variant": "standard",
-        "build": 5,
-        "chipFamilies": [
-            "ESP32",
-            "ESP32-S2",
-            "ESP32-C3",
-            "ESP32-S3"
-        ],
-        "builds": [
-            {
-                "chipFamily": "ESP32-C3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-5.standard.test-leak-fix.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-5.standard.test-leak-fix.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-5.standard.test-leak-fix.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-5.standard.test-leak-fix.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-S2",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-5.standard.test-leak-fix.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-5.standard.test-leak-fix.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-5.standard.test-leak-fix.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-5.standard.test-leak-fix.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32/bootloader.ESP32.v3.4.3-5.standard.test-leak-fix.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32/partitions.ESP32.v3.4.3-5.standard.test-leak-fix.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32/littlefs.ESP32.v3.4.3-5.standard.test-leak-fix.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32/firmware.ESP32.v3.4.3-5.standard.test-leak-fix.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-S3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-5.standard.test-leak-fix.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-5.standard.test-leak-fix.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-5.standard.test-leak-fix.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-5.standard.test-leak-fix.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "manifest": "firmware/v3.4.3-157-development/manifestAll-standard.json",
-        "files": "firmware/v3.4.3-157-development/filesAll.json",
-        "version": "v3.4.3",
-        "stage": "development",
-        "variant": "standard",
-        "build": 157,
-        "chipFamilies": [
-            "ESP32",
-            "ESP32-S2",
-            "ESP32-C3",
-            "ESP32-S3"
-        ],
-        "builds": [
-            {
-                "chipFamily": "ESP32-C3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-157.standard.development.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-157.standard.development.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-157.standard.development.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-157.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-S2",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-157.standard.development.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-157.standard.development.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-157.standard.development.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-157.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32/bootloader.ESP32.v3.4.3-157.standard.development.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32/partitions.ESP32.v3.4.3-157.standard.development.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32/littlefs.ESP32.v3.4.3-157.standard.development.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32/firmware.ESP32.v3.4.3-157.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-S3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-157.standard.development.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-157.standard.development.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-157.standard.development.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-157.standard.development.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "manifest": "firmware/v3.4.3-2-test-asyncws-360/manifestAll-standard.json",
-        "files": "firmware/v3.4.3-2-test-asyncws-360/filesAll.json",
-        "version": "v3.4.3",
-        "stage": "test-asyncws-360",
-        "variant": "standard",
-        "build": 2,
-        "chipFamilies": [
-            "ESP32",
-            "ESP32-S2",
-            "ESP32-C3",
-            "ESP32-S3"
-        ],
-        "builds": [
-            {
-                "chipFamily": "ESP32",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32/bootloader.ESP32.v3.4.3-2.standard.test-asyncws-360.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32/partitions.ESP32.v3.4.3-2.standard.test-asyncws-360.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32/littlefs.ESP32.v3.4.3-2.standard.test-asyncws-360.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32/firmware.ESP32.v3.4.3-2.standard.test-asyncws-360.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-C3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-2.standard.test-asyncws-360.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-2.standard.test-asyncws-360.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-2.standard.test-asyncws-360.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-2.standard.test-asyncws-360.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-S3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-2.standard.test-asyncws-360.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-2.standard.test-asyncws-360.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-2.standard.test-asyncws-360.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-2.standard.test-asyncws-360.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-S2",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-2.standard.test-asyncws-360.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-2.standard.test-asyncws-360.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-2.standard.test-asyncws-360.bin",
-                        "offset": 3538944,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-4.standard.test-psram-s2.bin",
                         "offset": 65536,
                         "filetype": "firmware"
                     }
@@ -1438,8 +124,8 @@
         "build": 135,
         "chipFamilies": [
             "ESP32",
-            "ESP32-S2",
             "ESP32-C3",
+            "ESP32-S2",
             "ESP32-S3"
         ],
         "builds": [
@@ -1592,8 +278,8 @@
         "build": 154,
         "chipFamilies": [
             "ESP32",
-            "ESP32-S2",
             "ESP32-C3",
+            "ESP32-S2",
             "ESP32-S3"
         ],
         "builds": [
@@ -1700,160 +386,6 @@
         ]
     },
     {
-        "manifest": "firmware/v3.3.2-120-stable/manifestAll-standard.json",
-        "files": "firmware/v3.3.2-120-stable/filesAll.json",
-        "version": "v3.3.2",
-        "stage": "stable",
-        "variant": "standard",
-        "build": 120,
-        "chipFamilies": [
-            "ESP32",
-            "ESP32-S2",
-            "ESP32-C3",
-            "ESP32-S3"
-        ],
-        "builds": [
-            {
-                "chipFamily": "ESP32-S3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-S3/bootloader.ESP32-S3.v3.3.2-120.standard.stable.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-S3/partitions.ESP32-S3.v3.3.2-120.standard.stable.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-S3/littlefs.ESP32-S3.v3.3.2-120.standard.stable.bin",
-                        "offset": 3473408,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-S3/firmware.ESP32-S3.v3.3.2-120.standard.stable.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-S2",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-S2/bootloader.ESP32-S2.v3.3.2-120.standard.stable.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-S2/partitions.ESP32-S2.v3.3.2-120.standard.stable.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-S2/littlefs.ESP32-S2.v3.3.2-120.standard.stable.bin",
-                        "offset": 3473408,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-S2/firmware.ESP32-S2.v3.3.2-120.standard.stable.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32/bootloader.ESP32.v3.3.2-120.standard.stable.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32/partitions.ESP32.v3.3.2-120.standard.stable.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32/littlefs.ESP32.v3.3.2-120.standard.stable.bin",
-                        "offset": 3473408,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32/firmware.ESP32.v3.3.2-120.standard.stable.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            },
-            {
-                "chipFamily": "ESP32-C3",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-C3/bootloader.ESP32-C3.v3.3.2-120.standard.stable.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-C3/partitions.ESP32-C3.v3.3.2-120.standard.stable.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-C3/littlefs.ESP32-C3.v3.3.2-120.standard.stable.bin",
-                        "offset": 3473408,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-C3/firmware.ESP32-C3.v3.3.2-120.standard.stable.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "manifest": "firmware/v3.3.2-120-stable/manifestAll-webSerial.json",
-        "files": "firmware/v3.3.2-120-stable/filesAll.json",
-        "version": "v3.3.2",
-        "stage": "stable",
-        "variant": "webSerial",
-        "build": 120,
-        "chipFamilies": [
-            "ESP32"
-        ],
-        "builds": [
-            {
-                "chipFamily": "ESP32",
-                "parts": [
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-WebSerial/bootloader.ESP32.v3.3.2-120.webSerial.stable.bin",
-                        "offset": 4096,
-                        "filetype": "bootloader"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-WebSerial/partitions.ESP32.v3.3.2-120.webSerial.stable.bin",
-                        "offset": 32768,
-                        "filetype": "partitions"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-WebSerial/littlefs.ESP32.v3.3.2-120.webSerial.stable.bin",
-                        "offset": 3473408,
-                        "filetype": "filesystem"
-                    },
-                    {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-WebSerial/firmware.ESP32.v3.3.2-120.webSerial.stable.bin",
-                        "offset": 65536,
-                        "filetype": "firmware"
-                    }
-                ]
-            }
-        ]
-    },
-    {
         "manifest": "firmware/v3.3.1-109-stable/manifestAll-standard.json",
         "files": "firmware/v3.3.1-109-stable/filesAll.json",
         "version": "v3.3.1",
@@ -1862,8 +394,8 @@
         "build": 109,
         "chipFamilies": [
             "ESP32",
-            "ESP32-S2",
             "ESP32-C3",
+            "ESP32-S2",
             "ESP32-S3"
         ],
         "builds": [
@@ -2008,64 +540,64 @@
         ]
     },
     {
-        "manifest": "firmware/v3.4.3-4-test-psram-s2/manifestAll-standard.json",
-        "files": "firmware/v3.4.3-4-test-psram-s2/filesAll.json",
+        "manifest": "firmware/v3.4.3-151-development/manifestAll-standard.json",
+        "files": "firmware/v3.4.3-151-development/filesAll.json",
         "version": "v3.4.3",
-        "stage": "test-psram-s2",
+        "stage": "development",
         "variant": "standard",
-        "build": 4,
+        "build": 151,
         "chipFamilies": [
             "ESP32",
-            "ESP32-S2",
             "ESP32-C3",
+            "ESP32-S2",
             "ESP32-S3"
         ],
         "builds": [
             {
-                "chipFamily": "ESP32-C3",
+                "chipFamily": "ESP32-S2",
                 "parts": [
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-4.standard.test-psram-s2.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-151.standard.development.bin",
                         "offset": 4096,
                         "filetype": "bootloader"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-4.standard.test-psram-s2.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-151.standard.development.bin",
                         "offset": 32768,
                         "filetype": "partitions"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-4.standard.test-psram-s2.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-151.standard.development.bin",
                         "offset": 3538944,
                         "filetype": "filesystem"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-4.standard.test-psram-s2.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-151.standard.development.bin",
                         "offset": 65536,
                         "filetype": "firmware"
                     }
                 ]
             },
             {
-                "chipFamily": "ESP32-S2",
+                "chipFamily": "ESP32-C3",
                 "parts": [
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-4.standard.test-psram-s2.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-151.standard.development.bin",
                         "offset": 4096,
                         "filetype": "bootloader"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-4.standard.test-psram-s2.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-151.standard.development.bin",
                         "offset": 32768,
                         "filetype": "partitions"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-4.standard.test-psram-s2.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-151.standard.development.bin",
                         "offset": 3538944,
                         "filetype": "filesystem"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-4.standard.test-psram-s2.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-151.standard.development.bin",
                         "offset": 65536,
                         "filetype": "firmware"
                     }
@@ -2075,22 +607,22 @@
                 "chipFamily": "ESP32",
                 "parts": [
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32/bootloader.ESP32.v3.4.3-4.standard.test-psram-s2.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32/bootloader.ESP32.v3.4.3-151.standard.development.bin",
                         "offset": 4096,
                         "filetype": "bootloader"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32/partitions.ESP32.v3.4.3-4.standard.test-psram-s2.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32/partitions.ESP32.v3.4.3-151.standard.development.bin",
                         "offset": 32768,
                         "filetype": "partitions"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32/littlefs.ESP32.v3.4.3-4.standard.test-psram-s2.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32/littlefs.ESP32.v3.4.3-151.standard.development.bin",
                         "offset": 3538944,
                         "filetype": "filesystem"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32/firmware.ESP32.v3.4.3-4.standard.test-psram-s2.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32/firmware.ESP32.v3.4.3-151.standard.development.bin",
                         "offset": 65536,
                         "filetype": "firmware"
                     }
@@ -2100,22 +632,640 @@
                 "chipFamily": "ESP32-S3",
                 "parts": [
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-4.standard.test-psram-s2.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-151.standard.development.bin",
                         "offset": 4096,
                         "filetype": "bootloader"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-4.standard.test-psram-s2.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-151.standard.development.bin",
                         "offset": 32768,
                         "filetype": "partitions"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-4.standard.test-psram-s2.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-151.standard.development.bin",
                         "offset": 3538944,
                         "filetype": "filesystem"
                     },
                     {
-                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-4.standard.test-psram-s2.bin",
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-151-development/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-151.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "manifest": "firmware/v3.4.3-3-test-elf-159/manifestAll-standard.json",
+        "files": "firmware/v3.4.3-3-test-elf-159/filesAll.json",
+        "version": "v3.4.3",
+        "stage": "test-elf-159",
+        "variant": "standard",
+        "build": 3,
+        "chipFamilies": [
+            "ESP32",
+            "ESP32-C3",
+            "ESP32-S2",
+            "ESP32-S3"
+        ],
+        "builds": [
+            {
+                "chipFamily": "ESP32-C3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-3.standard.test-elf-159.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-3.standard.test-elf-159.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-3.standard.test-elf-159.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-3.standard.test-elf-159.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S2",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-3.standard.test-elf-159.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-3.standard.test-elf-159.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-3.standard.test-elf-159.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-3.standard.test-elf-159.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32/bootloader.ESP32.v3.4.3-3.standard.test-elf-159.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32/partitions.ESP32.v3.4.3-3.standard.test-elf-159.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32/littlefs.ESP32.v3.4.3-3.standard.test-elf-159.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32/firmware.ESP32.v3.4.3-3.standard.test-elf-159.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-3.standard.test-elf-159.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-3.standard.test-elf-159.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-3.standard.test-elf-159.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-3.standard.test-elf-159.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "manifest": "firmware/v3.4.3-2-test-asyncws-360/manifestAll-standard.json",
+        "files": "firmware/v3.4.3-2-test-asyncws-360/filesAll.json",
+        "version": "v3.4.3",
+        "stage": "test-asyncws-360",
+        "variant": "standard",
+        "build": 2,
+        "chipFamilies": [
+            "ESP32",
+            "ESP32-C3",
+            "ESP32-S2",
+            "ESP32-S3"
+        ],
+        "builds": [
+            {
+                "chipFamily": "ESP32",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32/bootloader.ESP32.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32/partitions.ESP32.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32/littlefs.ESP32.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32/firmware.ESP32.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-C3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S2",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-2-test-asyncws-360/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-2.standard.test-asyncws-360.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "manifest": "firmware/v3.3.3-130-stable/manifestAll-standard.json",
+        "files": "firmware/v3.3.3-130-stable/filesAll.json",
+        "version": "v3.3.3",
+        "stage": "stable",
+        "variant": "standard",
+        "build": 130,
+        "chipFamilies": [
+            "ESP32",
+            "ESP32-C3",
+            "ESP32-S2",
+            "ESP32-S3"
+        ],
+        "builds": [
+            {
+                "chipFamily": "ESP32-S2",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-S2/bootloader.ESP32-S2.v3.3.3-130.standard.stable.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-S2/partitions.ESP32-S2.v3.3.3-130.standard.stable.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-S2/littlefs.ESP32-S2.v3.3.3-130.standard.stable.bin",
+                        "offset": 3473408,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-S2/firmware.ESP32-S2.v3.3.3-130.standard.stable.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-S3/bootloader.ESP32-S3.v3.3.3-130.standard.stable.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-S3/partitions.ESP32-S3.v3.3.3-130.standard.stable.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-S3/littlefs.ESP32-S3.v3.3.3-130.standard.stable.bin",
+                        "offset": 3473408,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-S3/firmware.ESP32-S3.v3.3.3-130.standard.stable.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32/bootloader.ESP32.v3.3.3-130.standard.stable.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32/partitions.ESP32.v3.3.3-130.standard.stable.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32/littlefs.ESP32.v3.3.3-130.standard.stable.bin",
+                        "offset": 3473408,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32/firmware.ESP32.v3.3.3-130.standard.stable.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-C3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-C3/bootloader.ESP32-C3.v3.3.3-130.standard.stable.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-C3/partitions.ESP32-C3.v3.3.3-130.standard.stable.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-C3/littlefs.ESP32-C3.v3.3.3-130.standard.stable.bin",
+                        "offset": 3473408,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-C3/firmware.ESP32-C3.v3.3.3-130.standard.stable.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "manifest": "firmware/v3.3.3-130-stable/manifestAll-webSerial.json",
+        "files": "firmware/v3.3.3-130-stable/filesAll.json",
+        "version": "v3.3.3",
+        "stage": "stable",
+        "variant": "webSerial",
+        "build": 130,
+        "chipFamilies": [
+            "ESP32"
+        ],
+        "builds": [
+            {
+                "chipFamily": "ESP32",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-WebSerial/bootloader.ESP32.v3.3.3-130.webSerial.stable.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-WebSerial/partitions.ESP32.v3.3.3-130.webSerial.stable.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-WebSerial/littlefs.ESP32.v3.3.3-130.webSerial.stable.bin",
+                        "offset": 3473408,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.3-130-stable/firmware_ESP32-WebSerial/firmware.ESP32.v3.3.3-130.webSerial.stable.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "manifest": "firmware/v3.4.3-152-development/manifestAll-standard.json",
+        "files": "firmware/v3.4.3-152-development/filesAll.json",
+        "version": "v3.4.3",
+        "stage": "development",
+        "variant": "standard",
+        "build": 152,
+        "chipFamilies": [
+            "ESP32",
+            "ESP32-C3",
+            "ESP32-S2",
+            "ESP32-S3"
+        ],
+        "builds": [
+            {
+                "chipFamily": "ESP32-S2",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-152.standard.development.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-152.standard.development.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-152.standard.development.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-152.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-C3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-152.standard.development.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-152.standard.development.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-152.standard.development.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-152.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32/bootloader.ESP32.v3.4.3-152.standard.development.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32/partitions.ESP32.v3.4.3-152.standard.development.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32/littlefs.ESP32.v3.4.3-152.standard.development.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32/firmware.ESP32.v3.4.3-152.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-152.standard.development.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-152.standard.development.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-152.standard.development.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-152-development/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-152.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "manifest": "firmware/v3.4.3-1-test-asyncws-360/manifestAll-standard.json",
+        "files": "firmware/v3.4.3-1-test-asyncws-360/filesAll.json",
+        "version": "v3.4.3",
+        "stage": "test-asyncws-360",
+        "variant": "standard",
+        "build": 1,
+        "chipFamilies": [
+            "ESP32",
+            "ESP32-C3",
+            "ESP32-S2",
+            "ESP32-S3"
+        ],
+        "builds": [
+            {
+                "chipFamily": "ESP32-S2",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-1.standard.test-asyncws-360.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-1.standard.test-asyncws-360.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-1.standard.test-asyncws-360.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-1.standard.test-asyncws-360.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-C3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-1.standard.test-asyncws-360.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-1.standard.test-asyncws-360.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-1.standard.test-asyncws-360.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-1.standard.test-asyncws-360.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-1.standard.test-asyncws-360.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-1.standard.test-asyncws-360.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-1.standard.test-asyncws-360.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-1.standard.test-asyncws-360.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32/bootloader.ESP32.v3.4.3-1.standard.test-asyncws-360.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32/partitions.ESP32.v3.4.3-1.standard.test-asyncws-360.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32/littlefs.ESP32.v3.4.3-1.standard.test-asyncws-360.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-1-test-asyncws-360/firmware_ESP32/firmware.ESP32.v3.4.3-1.standard.test-asyncws-360.bin",
                         "offset": 65536,
                         "filetype": "firmware"
                     }
@@ -2132,8 +1282,8 @@
         "build": 147,
         "chipFamilies": [
             "ESP32",
-            "ESP32-S2",
             "ESP32-C3",
+            "ESP32-S2",
             "ESP32-S3"
         ],
         "builds": [
@@ -2232,6 +1382,972 @@
                     },
                     {
                         "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.1-147-stable/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.1-147.standard.stable.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "manifest": "firmware/v3.4.3-158-development/manifestAll-standard.json",
+        "files": "firmware/v3.4.3-158-development/filesAll.json",
+        "version": "v3.4.3",
+        "stage": "development",
+        "variant": "standard",
+        "build": 158,
+        "chipFamilies": [
+            "ESP32",
+            "ESP32-C3",
+            "ESP32-S2",
+            "ESP32-S3"
+        ],
+        "builds": [
+            {
+                "chipFamily": "ESP32-S2",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-158.standard.development.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-158.standard.development.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-158.standard.development.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-158.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-C3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-158.standard.development.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-158.standard.development.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-158.standard.development.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-158.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-158.standard.development.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-158.standard.development.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-158.standard.development.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-158.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32/bootloader.ESP32.v3.4.3-158.standard.development.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32/partitions.ESP32.v3.4.3-158.standard.development.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32/littlefs.ESP32.v3.4.3-158.standard.development.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-158-development/firmware_ESP32/firmware.ESP32.v3.4.3-158.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "manifest": "firmware/v3.3.2-120-stable/manifestAll-standard.json",
+        "files": "firmware/v3.3.2-120-stable/filesAll.json",
+        "version": "v3.3.2",
+        "stage": "stable",
+        "variant": "standard",
+        "build": 120,
+        "chipFamilies": [
+            "ESP32",
+            "ESP32-C3",
+            "ESP32-S2",
+            "ESP32-S3"
+        ],
+        "builds": [
+            {
+                "chipFamily": "ESP32-S3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-S3/bootloader.ESP32-S3.v3.3.2-120.standard.stable.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-S3/partitions.ESP32-S3.v3.3.2-120.standard.stable.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-S3/littlefs.ESP32-S3.v3.3.2-120.standard.stable.bin",
+                        "offset": 3473408,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-S3/firmware.ESP32-S3.v3.3.2-120.standard.stable.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S2",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-S2/bootloader.ESP32-S2.v3.3.2-120.standard.stable.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-S2/partitions.ESP32-S2.v3.3.2-120.standard.stable.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-S2/littlefs.ESP32-S2.v3.3.2-120.standard.stable.bin",
+                        "offset": 3473408,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-S2/firmware.ESP32-S2.v3.3.2-120.standard.stable.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32/bootloader.ESP32.v3.3.2-120.standard.stable.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32/partitions.ESP32.v3.3.2-120.standard.stable.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32/littlefs.ESP32.v3.3.2-120.standard.stable.bin",
+                        "offset": 3473408,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32/firmware.ESP32.v3.3.2-120.standard.stable.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-C3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-C3/bootloader.ESP32-C3.v3.3.2-120.standard.stable.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-C3/partitions.ESP32-C3.v3.3.2-120.standard.stable.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-C3/littlefs.ESP32-C3.v3.3.2-120.standard.stable.bin",
+                        "offset": 3473408,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-C3/firmware.ESP32-C3.v3.3.2-120.standard.stable.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "manifest": "firmware/v3.3.2-120-stable/manifestAll-webSerial.json",
+        "files": "firmware/v3.3.2-120-stable/filesAll.json",
+        "version": "v3.3.2",
+        "stage": "stable",
+        "variant": "webSerial",
+        "build": 120,
+        "chipFamilies": [
+            "ESP32"
+        ],
+        "builds": [
+            {
+                "chipFamily": "ESP32",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-WebSerial/bootloader.ESP32.v3.3.2-120.webSerial.stable.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-WebSerial/partitions.ESP32.v3.3.2-120.webSerial.stable.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-WebSerial/littlefs.ESP32.v3.3.2-120.webSerial.stable.bin",
+                        "offset": 3473408,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.3.2-120-stable/firmware_ESP32-WebSerial/firmware.ESP32.v3.3.2-120.webSerial.stable.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "manifest": "firmware/v3.4.0-142-stable/manifestAll-standard.json",
+        "files": "firmware/v3.4.0-142-stable/filesAll.json",
+        "version": "v3.4.0",
+        "stage": "stable",
+        "variant": "standard",
+        "build": 142,
+        "chipFamilies": [
+            "ESP32",
+            "ESP32-C3",
+            "ESP32-S2",
+            "ESP32-S3"
+        ],
+        "builds": [
+            {
+                "chipFamily": "ESP32-S2",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.0-142.standard.stable.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.0-142.standard.stable.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.0-142.standard.stable.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.0-142.standard.stable.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-C3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.0-142.standard.stable.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.0-142.standard.stable.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.0-142.standard.stable.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.0-142.standard.stable.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.0-142.standard.stable.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.0-142.standard.stable.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.0-142.standard.stable.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.0-142.standard.stable.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32/bootloader.ESP32.v3.4.0-142.standard.stable.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32/partitions.ESP32.v3.4.0-142.standard.stable.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32/littlefs.ESP32.v3.4.0-142.standard.stable.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.0-142-stable/firmware_ESP32/firmware.ESP32.v3.4.0-142.standard.stable.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "manifest": "firmware/v3.4.3-159-development/manifestAll-standard.json",
+        "files": "firmware/v3.4.3-159-development/filesAll.json",
+        "version": "v3.4.3",
+        "stage": "development",
+        "variant": "standard",
+        "build": 159,
+        "chipFamilies": [
+            "ESP32",
+            "ESP32-C3",
+            "ESP32-S2",
+            "ESP32-S3"
+        ],
+        "builds": [
+            {
+                "chipFamily": "ESP32-C3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-159.standard.development.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-159.standard.development.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-159.standard.development.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-159.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S2",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-159.standard.development.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-159.standard.development.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-159.standard.development.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-159.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32/bootloader.ESP32.v3.4.3-159.standard.development.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32/partitions.ESP32.v3.4.3-159.standard.development.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32/littlefs.ESP32.v3.4.3-159.standard.development.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32/firmware.ESP32.v3.4.3-159.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-159.standard.development.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-159.standard.development.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-159.standard.development.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-159-development/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-159.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "manifest": "firmware/v3.4.3-7-test-leak-fix/manifestAll-standard.json",
+        "files": "firmware/v3.4.3-7-test-leak-fix/filesAll.json",
+        "version": "v3.4.3",
+        "stage": "test-leak-fix",
+        "variant": "standard",
+        "build": 7,
+        "chipFamilies": [
+            "ESP32",
+            "ESP32-C3",
+            "ESP32-S2",
+            "ESP32-S3"
+        ],
+        "builds": [
+            {
+                "chipFamily": "ESP32-S3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-7-test-leak-fix/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-7.standard.test-leak-fix.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-7-test-leak-fix/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-7.standard.test-leak-fix.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-7-test-leak-fix/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-7.standard.test-leak-fix.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-7-test-leak-fix/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-7.standard.test-leak-fix.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S2",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-7-test-leak-fix/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-7.standard.test-leak-fix.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-7-test-leak-fix/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-7.standard.test-leak-fix.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-7-test-leak-fix/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-7.standard.test-leak-fix.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-7-test-leak-fix/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-7.standard.test-leak-fix.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-7-test-leak-fix/firmware_ESP32/bootloader.ESP32.v3.4.3-7.standard.test-leak-fix.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-7-test-leak-fix/firmware_ESP32/partitions.ESP32.v3.4.3-7.standard.test-leak-fix.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-7-test-leak-fix/firmware_ESP32/littlefs.ESP32.v3.4.3-7.standard.test-leak-fix.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-7-test-leak-fix/firmware_ESP32/firmware.ESP32.v3.4.3-7.standard.test-leak-fix.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-C3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-7-test-leak-fix/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-7.standard.test-leak-fix.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-7-test-leak-fix/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-7.standard.test-leak-fix.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-7-test-leak-fix/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-7.standard.test-leak-fix.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-7-test-leak-fix/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-7.standard.test-leak-fix.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "manifest": "firmware/v3.4.3-6-test-leak-fix/manifestAll-standard.json",
+        "files": "firmware/v3.4.3-6-test-leak-fix/filesAll.json",
+        "version": "v3.4.3",
+        "stage": "test-leak-fix",
+        "variant": "standard",
+        "build": 6,
+        "chipFamilies": [
+            "ESP32",
+            "ESP32-C3",
+            "ESP32-S2",
+            "ESP32-S3"
+        ],
+        "builds": [
+            {
+                "chipFamily": "ESP32-S2",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-6.standard.test-leak-fix.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-6.standard.test-leak-fix.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-6.standard.test-leak-fix.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-6.standard.test-leak-fix.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-C3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-6.standard.test-leak-fix.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-6.standard.test-leak-fix.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-6.standard.test-leak-fix.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-6.standard.test-leak-fix.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-6.standard.test-leak-fix.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-6.standard.test-leak-fix.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-6.standard.test-leak-fix.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-6.standard.test-leak-fix.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32/bootloader.ESP32.v3.4.3-6.standard.test-leak-fix.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32/partitions.ESP32.v3.4.3-6.standard.test-leak-fix.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32/littlefs.ESP32.v3.4.3-6.standard.test-leak-fix.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-6-test-leak-fix/firmware_ESP32/firmware.ESP32.v3.4.3-6.standard.test-leak-fix.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "manifest": "firmware/v3.4.3-157-development/manifestAll-standard.json",
+        "files": "firmware/v3.4.3-157-development/filesAll.json",
+        "version": "v3.4.3",
+        "stage": "development",
+        "variant": "standard",
+        "build": 157,
+        "chipFamilies": [
+            "ESP32",
+            "ESP32-C3",
+            "ESP32-S2",
+            "ESP32-S3"
+        ],
+        "builds": [
+            {
+                "chipFamily": "ESP32-C3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-157.standard.development.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-157.standard.development.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-157.standard.development.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-157.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S2",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-157.standard.development.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-157.standard.development.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-157.standard.development.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-157.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32/bootloader.ESP32.v3.4.3-157.standard.development.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32/partitions.ESP32.v3.4.3-157.standard.development.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32/littlefs.ESP32.v3.4.3-157.standard.development.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32/firmware.ESP32.v3.4.3-157.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-157.standard.development.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-157.standard.development.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-157.standard.development.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-157-development/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-157.standard.development.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "manifest": "firmware/v3.4.3-5-test-leak-fix/manifestAll-standard.json",
+        "files": "firmware/v3.4.3-5-test-leak-fix/filesAll.json",
+        "version": "v3.4.3",
+        "stage": "test-leak-fix",
+        "variant": "standard",
+        "build": 5,
+        "chipFamilies": [
+            "ESP32",
+            "ESP32-C3",
+            "ESP32-S2",
+            "ESP32-S3"
+        ],
+        "builds": [
+            {
+                "chipFamily": "ESP32-C3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-C3/bootloader.ESP32-C3.v3.4.3-5.standard.test-leak-fix.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-C3/partitions.ESP32-C3.v3.4.3-5.standard.test-leak-fix.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-C3/littlefs.ESP32-C3.v3.4.3-5.standard.test-leak-fix.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-C3/firmware.ESP32-C3.v3.4.3-5.standard.test-leak-fix.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S2",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-S2/bootloader.ESP32-S2.v3.4.3-5.standard.test-leak-fix.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-S2/partitions.ESP32-S2.v3.4.3-5.standard.test-leak-fix.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-S2/littlefs.ESP32-S2.v3.4.3-5.standard.test-leak-fix.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-S2/firmware.ESP32-S2.v3.4.3-5.standard.test-leak-fix.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32/bootloader.ESP32.v3.4.3-5.standard.test-leak-fix.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32/partitions.ESP32.v3.4.3-5.standard.test-leak-fix.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32/littlefs.ESP32.v3.4.3-5.standard.test-leak-fix.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32/firmware.ESP32.v3.4.3-5.standard.test-leak-fix.bin",
+                        "offset": 65536,
+                        "filetype": "firmware"
+                    }
+                ]
+            },
+            {
+                "chipFamily": "ESP32-S3",
+                "parts": [
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-5.standard.test-leak-fix.bin",
+                        "offset": 4096,
+                        "filetype": "bootloader"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-5.standard.test-leak-fix.bin",
+                        "offset": 32768,
+                        "filetype": "partitions"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-5.standard.test-leak-fix.bin",
+                        "offset": 3538944,
+                        "filetype": "filesystem"
+                    },
+                    {
+                        "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-5.standard.test-leak-fix.bin",
                         "offset": 65536,
                         "filetype": "firmware"
                     }
