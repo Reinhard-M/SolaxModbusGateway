@@ -1,0 +1,30 @@
+{
+    "name": "SolaxModbusGateway (v3.4.3-test-elf-159)",
+    "chipFamily": "ESP32-S3",
+    "stage": "test-elf-159",
+    "build": 3,
+    "variant": "standard",
+    "version": "v3.4.3",
+    "parts": [
+        {
+            "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S3/bootloader.ESP32-S3.v3.4.3-3.standard.test-elf-159.bin",
+            "offset": 4096,
+            "filetype": "bootloader"
+        },
+        {
+            "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S3/partitions.ESP32-S3.v3.4.3-3.standard.test-elf-159.bin",
+            "offset": 32768,
+            "filetype": "partitions"
+        },
+        {
+            "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S3/littlefs.ESP32-S3.v3.4.3-3.standard.test-elf-159.bin",
+            "offset": 3538944,
+            "filetype": "filesystem"
+        },
+        {
+            "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-3-test-elf-159/firmware_ESP32-S3/firmware.ESP32-S3.v3.4.3-3.standard.test-elf-159.bin",
+            "offset": 65536,
+            "filetype": "firmware"
+        }
+    ]
+}
