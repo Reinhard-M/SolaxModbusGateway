@@ -11,6 +11,7 @@ on:
       - stable
       - prelive
       - development
+      - 'test-**'
     paths:
       - '**.cpp'
       - '**.h'
@@ -75,6 +76,7 @@ jobs:
           cp .pio/build/${{ matrix.variant.firmware }}/firmware.bin firmware/
           cp .pio/build/${{ matrix.variant.firmware }}/partitions.bin firmware/
           cp .pio/build/${{ matrix.variant.firmware }}/bootloader.bin firmware/
+          cp .pio/build/${{ matrix.variant.firmware }}/firmware.elf firmware/elf.bin
           if [ -d "data" ]; then
             platformio run --target buildfs -e ${{ matrix.variant.firmware }}
             cp .pio/build/${{ matrix.variant.firmware }}/littlefs.bin firmware/
