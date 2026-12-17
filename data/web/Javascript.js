@@ -87,6 +87,13 @@ const combinedFunctionMap = {
   ...filesFunctionMap
 };
 
+/******************************************************************************************
+ * register a callback function by name, used by external modules like handlefiles.js
+ * *****************************************************************************************/
+export function registerCallback(name, fn) {
+  if (typeof fn === 'function') { combinedFunctionMap[name] = fn; }
+}
+
 export let ws;    // websocket handle
 var datavalues;   // form data values as string to check, if "needToSave" Dialog should be shown
 
