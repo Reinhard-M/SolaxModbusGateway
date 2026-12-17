@@ -1,0 +1,14 @@
+{
+    "name": "SolaxModbusGateway (v3.4.3-test-leak-fix)",
+    "chipFamily": "ESP32",
+    "stage": "test-leak-fix",
+    "build": 5,
+    "variant": "standard",
+    "version": "v3.4.3",
+    "parts": [
+        {
+            "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-5-test-leak-fix/firmware_ESP32/merged-firmware.ESP32.v3.4.3-5.standard.test-leak-fix.bin",
+            "offset": 0
+        }
+    ]
+}
