@@ -1,0 +1,14 @@
+{
+    "name": "SolaxModbusGateway (v3.4.3-test-psram-s2)",
+    "chipFamily": "ESP32",
+    "stage": "test-psram-s2",
+    "build": 4,
+    "variant": "standard",
+    "version": "v3.4.3",
+    "parts": [
+        {
+            "path": "https://tobiasfaust.github.io/SolaxModbusGateway/firmware/v3.4.3-4-test-psram-s2/firmware_ESP32/merged-firmware.ESP32.v3.4.3-4.standard.test-psram-s2.bin",
+            "offset": 0
+        }
+    ]
+}
